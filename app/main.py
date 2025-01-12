@@ -5,6 +5,8 @@ from pydantic import BaseModel
 from app import models, schemas
 from app.database import engine, get_db
 
+import utils.transport
+import utils.session
 models.Base.metadata.create_all(bind=engine)
 
 app = FastAPI(title="Task API")
